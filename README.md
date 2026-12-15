@@ -37,15 +37,19 @@ Construindo soluções através do código, explorando tecnologias e transforman
 
 Sou estudante de **Ciência da Computação**, com interesse em desenvolvimento de software e foco especial no universo Backend.
 
-Tenho direcionado meus estudos para a construção de aplicações, desenvolvimento de APIs, lógica de programação e gerenciamento de bancos de dados.
 
-Gosto de compreender a estrutura por trás dos sistemas, explorar diferentes tecnologias e aplicar conhecimentos em projetos práticos.
+Tenho interesse em desenvolvimento de software e desenvolvimento Web, com foco na criação de sites, aplicações e soluções digitais funcionais, eficientes e bem estruturadas.
 
-- 🎓 Ciência da Computação
-- 💻 Direcionamento para desenvolvimento Backend
-- ⚙️ Interesse em APIs REST e arquitetura de sistemas
-- 🗄️ Estudos em bancos de dados e manipulação de informações
-- 🚀 Aprendizado contínuo através de projetos e experimentação
+Busco desenvolver minhas habilidades tanto no Backend quanto no Frontend, explorando tecnologias modernas, arquitetura de sistemas, desenvolvimento de APIs e gerenciamento de bancos de dados. Também tenho interesse em inteligência artificial e em como aplicá-la ao desenvolvimento de software.
+
+- 🎓 Graduando em Ciência da Computação
+- 💻 Desenvolvimento Full Stack (Web e Software), com direcionamento para Backend
+- 🌐 Criação de sites, aplicações Web e interfaces responsivas
+- ⚙️ Desenvolvimento e integração de APIs REST
+- 🗄️ Modelagem, integração e gerenciamento de bancos de dados
+- 🧠 Interesse em arquitetura de software e inteligência artificial
+- 🚀 Aprimoramento contínuo por meio de projetos práticos e novos desafios
+
 
 ---
 
