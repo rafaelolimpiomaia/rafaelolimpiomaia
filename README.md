@@ -145,7 +145,36 @@ Tecnologias, ferramentas e conceitos com os quais tenho trabalhado, estudado ou 
 </p>
 
 
----
+
+<!-- ================================================= -->
+<!-- OFFICE -->
+<!-- ================================================= -->
+
+<!-- ================================================= -->
+<!-- OFFICE -->
+<!-- ================================================= -->
+
+<!-- ================================================= -->
+<!-- OFFICE -->
+<!-- ================================================= -->
+
+<!-- ================================================= -->
+<!-- OFFICE -->
+<!-- ================================================= -->
+
+### Pacote Office
+<p>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="Word"/>
+  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="PowerPoint"/>
+  <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook"/>
+  <img src="https://img.shields.io/badge/OneNote-7719AA?style=for-the-badge&logo=microsoftonenote&logoColor=white" alt="OneNote"/>
+  <img src="https://img.shields.io/badge/OneDrive-0078D4?style=for-the-badge&logo=microsoftonedrive&logoColor=white" alt="OneDrive"/>
+  <img src="https://img.shields.io/badge/Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white" alt="Access"/>
+</p>
+
+
+
 
 
 
