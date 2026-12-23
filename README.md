@@ -1,233 +1,25 @@
-
-<!-- ================================================= -->
-<!-- HEADER -->
-<!-- ================================================= -->
-
-<div align="center">
-
 # Rafael
 
-### Computer Science Student | FullStack Developer
+**Estudante de Ciência da Computação | Desenvolvedor Full Stack com foco em Backend**
 
-Construindo soluções através do código, explorando tecnologias e transformando conhecimento em projetos.
+[![Portfólio](https://img.shields.io/badge/Portfólio-181717?style=flat-square&logo=github&logoColor=white)](LINK-DO-SEU-PORTFOLIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMi0uMDItMy4wMy0xLjg1LTMuMDMtMS44NSAwLTIuMTMgMS40NC0yLjEzIDIuOTR2NS42Nkg5LjM1VjloMy40MnYxLjU2aC4wNGEzLjggMy44IDAgMCAxIDMuMzctMS44NWMzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMiAyLjA2IDIuMDYgMCAwIDEgMCA0LjEybTEuNzggMTMuMDJIMy41NlY5aDMuNTZ6TTIyLjIyIDBIMS43OEMuOCAwIDAgLjc3IDAgMS43M3YyMC41NEMwIDIzLjIzLjggMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDAiLz48L3N2Zz4%3D)](LINK-DO-LINKEDIN)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rafamaia1011@gmail.com)
 
-<br/>
+## Sobre mim
 
-<a href="https://github.com/rafaelolimpiomaia">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="LINK-DO-LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:rafamaia1011@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+Desenvolvo sites, aplicações web e APIs REST, da modelagem do banco de dados à interface. Tenho interesse em arquitetura de software e em inteligência artificial aplicada ao desenvolvimento.
 
-</div>
+Estou aberto a conexões, troca de conhecimentos e oportunidades profissionais.
 
-<br/>
+## Tecnologias
 
----
-
-<!-- ================================================= -->
-<!-- ABOUT -->
-<!-- ================================================= -->
-
-## 01. Sobre mim
-
-Sou estudante de **Ciência da Computação**, com interesse em desenvolvimento de software e foco especial no universo Backend.
-
-
-Tenho interesse em desenvolvimento de software e desenvolvimento Web, com foco na criação de sites, aplicações e soluções digitais funcionais, eficientes e bem estruturadas.
-
-Busco desenvolver minhas habilidades tanto no Backend quanto no Frontend, explorando tecnologias modernas, arquitetura de sistemas, desenvolvimento de APIs e gerenciamento de bancos de dados. Também tenho interesse em inteligência artificial e em como aplicá-la ao desenvolvimento de software.
-
-- 🎓 Graduando em Ciência da Computação
-- 💻 Desenvolvimento Full Stack (Web e Software), com direcionamento para Backend
-- 🌐 Criação de sites, aplicações Web e interfaces responsivas
-- ⚙️ Desenvolvimento e integração de APIs REST
-- 🗄️ Modelagem, integração e gerenciamento de bancos de dados
-- 🧠 Interesse em arquitetura de software e inteligência artificial
-- 🚀 Aprimoramento contínuo por meio de projetos práticos e novos desafios
-
-
----
-
-<!-- ================================================= -->
-<!-- PORTFOLIO -->
-<!-- ================================================= -->
-
-## 02. Portfólio em destaque
-
-<div align="center">
-
-### Conheça meus projetos
-
-Uma seleção de projetos, aplicações e soluções desenvolvidas durante minha jornada na tecnologia.
-
-<br/>
-
-<a href="LINK-DO-SEU-PORTFOLIO">
-  <img src="https://img.shields.io/badge/ACESSAR_PORTFÓLIO-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-</div>
-
-> Aqui você encontra meus projetos, aplicações e experimentos práticos, com suas respectivas tecnologias e funcionalidades.
-
----
-
-
-
-
-<!-- ================================================= -->
-<!-- TECH STACK -->
-<!-- ================================================= -->
-
-## 03. Stack e tecnologias
-
-Tecnologias, ferramentas e conceitos com os quais tenho trabalhado, estudado ou explorado durante minha formação.
-
-### Linguagens de programação
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-</p>
-
-### Frontend e desenvolvimento web
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</p>
-
-### Backend e desenvolvimento de APIs
-
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_APIs-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
-</p>
-
-### Banco de dados
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</p>
-
-### Inteligência artificial e desenvolvimento assistido por IA
-
-<p>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white"/>
-</p>
-
-
-### Ferramentas e controle de versão
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-</p>
-
-
-
-<!-- ================================================= -->
-<!-- OFFICE -->
-<!-- ================================================= -->
-
-<!-- ================================================= -->
-<!-- OFFICE -->
-<!-- ================================================= -->
-
-<!-- ================================================= -->
-<!-- OFFICE -->
-<!-- ================================================= -->
-
-<!-- ================================================= -->
-<!-- OFFICE -->
-<!-- ================================================= -->
-
-### Pacote Office
-<p>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="Word"/>
-  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="PowerPoint"/>
-  <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook"/>
-  <img src="https://img.shields.io/badge/OneNote-7719AA?style=for-the-badge&logo=microsoftonenote&logoColor=white" alt="OneNote"/>
-  <img src="https://img.shields.io/badge/OneDrive-0078D4?style=for-the-badge&logo=microsoftonedrive&logoColor=white" alt="OneDrive"/>
-  <img src="https://img.shields.io/badge/Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white" alt="Access"/>
-</p>
-
-
-
-
-
-
-<!-- ================================================= -->
-<!-- CURRENT FOCUS -->
-<!-- ================================================= -->
-
-## 04. Atualmente explorando
-
-Áreas e tecnologias que fazem parte do meu desenvolvimento técnico e dos projetos que venho construindo.
-
-| Área | Direcionamento |
+| Área | Ferramentas |
 |---|---|
-| Backend | Desenvolvimento de aplicações com Python, Django e Node.js |
-| Frontend | Construção de interfaces com React.js, JavaScript, TypeScript, HTML e CSS |
-| APIs REST | Desenvolvimento, integração e comunicação entre aplicações |
-| Banco de dados | Modelagem, consultas SQL e gerenciamento com PostgreSQL, MySQL e SQLite |
-| Engenharia de software | Arquitetura, organização de código e desenvolvimento de aplicações escaláveis |
-| Inteligência artificial | Desenvolvimento assistido por IA com Claude Code e OpenAI Codex |
-| Versionamento | Controle de versões e colaboração utilizando Git, GitHub e GitLab |
-
----
-
-
-
-<!-- ================================================= -->
-<!-- CONTACT -->
-<!-- ================================================= -->
-
-## 06. Vamos nos conectar?
-
-Estou aberto a conexões, troca de conhecimentos e oportunidades de desenvolvimento profissional.
-
-<div align="left">
-
-<a href="LINK-DO-LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/rafaelolimpiomaia">
-  <img src="https://img.shields.io/badge/GitHub-Seguir-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:SEU-EMAIL@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Enviar_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-*Evoluindo um projeto de cada vez.*
-
-</div>
+| **Linguagens** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white) |
+| **Frontend** | ![React.js](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+| **Banco de dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIyIDFDMTMgMiA2IDggNSAxN0wyIDIzaDJsMi00YzggMCAxMi00IDEzLTloLTRsNS0yYzEtMiAyLTQgMi03ek0xNyA2IDcgMTdjMi01IDUtOCAxMC0xMXoiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPiAgPC9zdmc%2B) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjkiIHJ5PSI0Ii8%2BPHBhdGggZD0iTTMgOGMzIDQgMTUgNCAxOCAwdjRjLTMgNC0xNSA0LTE4IDB6TTMgMTVjMyA0IDE1IDQgMTggMHY0Yy0zIDUtMTUgNS0xOCAweiIvPiAgPC9zdmc%2B) |
+| **IA no desenvolvimento** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIyLjMgOS44YTYgNiAwIDAgMC0uNS00LjlBNiA2IDAgMCAwIDE1LjMgMiA2IDYgMCAwIDAgNSA0LjIgNiA2IDAgMCAwIDEgN2E2IDYgMCAwIDAgLjcgNyA2IDYgMCAwIDAgLjUgNUE2IDYgMCAwIDAgOC44IDIyYTYgNiAwIDAgMCA0LjUgMiA2IDYgMCAwIDAgNS43LTQuMiA2IDYgMCAwIDAgNC0zIDYgNiAwIDAgMC0uNy03bS05IDEyLjZhNSA1IDAgMCAxLTMtMWguMmw0LjgtMi45LjQtLjZWMTFsMiAxLjJWMThhNC41IDQuNSAwIDAgMS00LjQgNC41bS05LjctNC4xYTUgNSAwIDAgMS0uNS0zaC4xTDggMTguMmExIDEgMCAwIDAgLjggMGw1LjgtMy4zVjE3TDkuNyAyMGE0LjUgNC41IDAgMCAxLTYuMS0xLjdNMi4zIDcuOWE1IDUgMCAwIDEgMi40LTJ2NS43YTEgMSAwIDAgMCAuNC43bDUuOCAzLjMtMiAxLjItNS0yLjhBNC41IDQuNSAwIDAgMSAyLjQgOHpNMTkgMTEuOGwtNS44LTMuNCAyLTEuMiA1IDIuOGE0LjUgNC41IDAgMCAxLS44IDguMXYtNS43em0yLTN2LS4yTDE2IDZhMSAxIDAgMCAwLS44IDBMOS40IDkuMlY3TDE0LjMgNGE0LjUgNC41IDAgMCAxIDYuNiA0Ljd6bS0xMi42IDQtMi0xLjFWNmE0LjUgNC41IDAgMCAxIDcuMy0zLjVsLS4xLjEtNC44IDIuOC0uNC42em0xLjEtMi4zTDEyIDlsMi42IDEuNXYzTDEyIDE1bC0yLjYtMS41WiIvPiAgPC9zdmc%2B) |
+| **Ferramentas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIzLjE1IDIuNTkgMTguMjEuMmExLjUgMS41IDAgMCAwLTEuNy4yOUw3LjA1IDkuMTMgMi45MyA2YTEgMSAwIDAgMC0xLjI4LjA2TC4zMyA3LjI2YTEgMSAwIDAgMCAwIDEuNDhMMy45IDEyIC4zMyAxNS4yNmExIDEgMCAwIDAgMCAxLjQ4bDEuMzIgMS4yYTEgMSAwIDAgMCAxLjI4LjA2bDQuMTItMy4xMyA5LjQ2IDguNjNhMS41IDEuNSAwIDAgMCAxLjcuMjlsNC45NC0yLjM4YTEuNSAxLjUgMCAwIDAgLjg1LTEuMzVWMy45NGExLjUgMS41IDAgMCAwLS44NS0xLjM1TTE4IDE3LjQ1IDEwLjgzIDEyIDE4IDYuNTV6Ii8%2BPC9zdmc%2B) |
+| **Pacote Office** | ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTcgMmgxNnYyMEg3eiIgb3BhY2l0eT0iLjYiLz48cGF0aCBkPSJNMCA1aDE0djE0SDB6Ii8%2BPHBhdGggZD0iTTQgOGw2IDhNMTAgOGwtNiA4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMTczNDYiIHN0cm9rZS13aWR0aD0iMiIvPiAgPC9zdmc%2B) ![Word](https://img.shields.io/badge/Word-2B579A?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTcgMmgxNnYyMEg3eiIgb3BhY2l0eT0iLjYiLz48cGF0aCBkPSJNMCA1aDE0djE0SDB6Ii8%2BPHBhdGggZD0iTTIgOGwyIDggMy03IDMgNyAyLTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJCNTc5QSIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPC9zdmc%2B) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGNpcmNsZSBjeD0iMTMiIGN5PSIxMiIgcj0iMTEiIG9wYWNpdHk9Ii42Ii8%2BPHBhdGggZD0iTTAgNWgxNHYxNEgweiIvPjxwYXRoIGQ9Ik01IDE3VjhoM2EyIDIgMCAwIDEgMCA1SDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0I3NDcyQSIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPC9zdmc%2B) ![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTggM2gxNXY0bC03IDUtMy0yVjZIOHpNMTMgMTJsMyAyIDctNXYxMUg4di0yaDV6Ii8%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCA3aDEydjEwSDB6TTYgOWEzIDMgMCAxIDAgMCA2IDMgMyAwIDAgMCAwLTZ6bTAgMS41YTEuNSAxLjUgMCAxIDEgMCAzIDEuNSAxLjUgMCAwIDEgMC0zeiIvPiAgPC9zdmc%2B) ![OneNote](https://img.shields.io/badge/OneNote-7719AA?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTcgMmgxNnYyMEg3eiIgb3BhY2l0eT0iLjYiLz48cGF0aCBkPSJNMCA1aDE0djE0SDB6Ii8%2BPHBhdGggZD0iTTQgMTdWOGw2IDhWNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzcxOUFBIiBzdHJva2Utd2lkdGg9IjIiLz4gPC9zdmc%2B) ![OneDrive](https://img.shields.io/badge/OneDrive-0078D4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTYgMjBhNSA1IDAgMCAxLTEtMTAgNyA3IDAgMCAxIDEzLTEgNS41IDUuNSAwIDAgMSAwIDExeiIvPiAgPC9zdmc%2B) ![Access](https://img.shields.io/badge/Access-A4373A?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTcgNGMzLTMgMTMtMyAxNiAwdjE2Yy0zIDMtMTMgMy0xNiAweiIgb3BhY2l0eT0iLjYiLz48cGF0aCBkPSJNMCA1aDE0djE0SDB6Ii8%2BPHBhdGggZD0iTTMgMTdsNC05IDQgOU01IDE0aDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0E0MzczQSIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPC9zdmc%2B) |
